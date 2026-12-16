@@ -52,19 +52,21 @@ def outro(im, d, t, start):
     ctext(d, 1110, "Follow @shutterlensphotography", fM(50), FG, a)
     ctext(d, 1180, "for a new photo tip every day", fM(42), MUTED, a)
 
-# A few soft chords so consecutive Reels don't all sound the same.
-CHORDS = [(220, 277.18, 329.63, 440), (196, 246.94, 293.66, 392), (174.61, 220, 261.63, 349.23), (233.08, 293.66, 349.23, 466.16)]
-
-def render(frame_fn, dur, out, chord=0):
-    a, b, c, e = CHORDS[chord % len(CHORDS)]
-    expr = (f"0.06*sin(2*PI*{a}*t)*(1+0.3*sin(2*PI*0.25*t))+0.045*sin(2*PI*{b}*t)"
-            f"+0.04*sin(2*PI*{c}*t)+0.03*sin(2*PI*{e}*t)")
+def render(frame_fn, dur, out, style=0, clicks=(), bpm=96, chord=None):
+    """Render frames + music bed. clicks = scene-change times (s) for a camera-shutter sound.
+    style picks one of four chord progressions; vary it between Reels."""
+    import tempfile
+    from slp.music import make
+    if chord is not None: style = chord
+    wav = tempfile.NamedTemporaryFile(suffix=".wav", delete=False).name
+    make(wav, dur, style=style, bpm=bpm, clicks=clicks)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-        "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", f"aevalsrc='{expr}':s=44100:d={dur}",
-        "-af", f"afade=t=in:d=1.5,afade=t=out:st={dur-2}:d=2,lowpass=f=1800",
+        "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav,
+        "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-profile:v", "high", "-crf", "20",
-        "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+        "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     for i in range(int(FPS * dur)):
         p.stdin.write(frame_fn(i / FPS).tobytes())
     p.stdin.close()
     if p.wait() != 0: raise SystemExit("ffmpeg failed")
+    os.unlink(wav)

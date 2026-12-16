@@ -55,4 +55,4 @@ def frame(t):
     return im
 
 if __name__ == "__main__":
-    render(frame, DUR, sys.argv[1] if len(sys.argv) > 1 else "reels/01_aperture.mp4", chord=0)
+    render(frame, DUR, sys.argv[1] if len(sys.argv) > 1 else "reels/01_aperture.mp4", style=0, clicks=(2.8, 10.5, 13.2))

@@ -11,7 +11,10 @@ This repository makes and posts one animated photography-tip Reel a day to Insta
    - Keep the look: dark background, amber accent, Inter font. `canvas()` draws the official logo
      (`logo.png`) and the "PHOTO TIP #NN" header; `outro(im, d, t, start)` shows the large logo. Keep
      content below y≈260 so it never overlaps the header.
-   - Pass `chord=NN` to `render()` so the background tone varies.
+   - Audio: `render(frame, DUR, out, style=NN % 4, clicks=(...scene-change times...))` adds an original
+     music bed (beat, chords, arpeggio) plus a camera-shutter click at each scene change, mixed to
+     -14 LUFS. Vary `style` (0–3) and optionally `bpm` (88–110) between Reels. Never leave a Reel silent;
+     check with `ffmpeg -i FILE -af ebur128 -vn -f null -` that integrated loudness is about -14 LUFS.
 3. Render to `reels/NN_<slug>.mp4`. Check 4–5 frames by eye (ffmpeg -ss … -frames:v 1) for cut-off or
    overlapping text before posting.
 4. Commit and push to `main`. Video URL:
