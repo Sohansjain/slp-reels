@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
 BG = (14, 14, 16); FG = (240, 236, 228); ACC = (255, 176, 59); MUTED = (140, 136, 130)
-_F = "/usr/share/fonts/opentype/inter/"
+_F = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts") + "/"
 
 def fB(s): return ImageFont.truetype(_F + "Inter-Bold.otf", s)
 def fM(s): return ImageFont.truetype(_F + "Inter-Medium.otf", s)

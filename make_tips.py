@@ -1,0 +1,197 @@
+import json
+T = []
+def tip(id, title, hook, tease, subtitle, demo, cheat, caption, tags, cheat_title="Cheat sheet"):
+    T.append(dict(id=id, title=title, hook=hook, tease=tease, subtitle=subtitle, demo=demo,
+                  cheat_title=cheat_title, cheat=cheat, caption=caption, hashtags=tags))
+CTA = "💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day."
+
+tip(2, "Shutter speed", ["Frozen action or", "dreamy motion blur?"], "Shutter speed decides.",
+    "How long your sensor sees the light",
+    dict(type="shutter", values=["1/1000", "1/250", "1/60", "1/15"], labels=["Fast: motion frozen", "Slow: motion blur"],
+         note="fast = sharp action · slow = blur and more light"),
+    [("1/1000 s+", "Sports, birds, kids"), ("1/125 – 1/250 s", "Street & everyday"), ("1/30 s & slower", "Blur effects (use a tripod)")],
+    "Frozen action or dreamy motion blur? 🚗💨\n\nIt's SHUTTER SPEED: how long the sensor sees light.\n🔸 Fast (1/1000) = motion frozen\n🔸 Slow (1/15) = motion blur + brighter photo\nTip: handheld, stay faster than 1/focal length.",
+    "#photographytips #shutterspeed #camerasettings #learnphotography #indianphotography")
+tip(3, "ISO", ["Why do night photos", "look grainy?"], "Blame (or thank) ISO.",
+    "Brightens the photo, but adds grain",
+    dict(type="iso", values=["ISO 100", "ISO 400", "ISO 1600", "ISO 6400"], labels=["Low ISO: clean, darker", "High ISO: bright, grainy"],
+         note="raise ISO last, after aperture and shutter"),
+    [("ISO 100 – 200", "Bright daylight"), ("ISO 400 – 800", "Indoors, cloudy"), ("ISO 1600+", "Night & concerts")],
+    "Why do night photos look grainy? 🌙\n\nISO brightens your photo but adds noise (grain).\n🔸 Low ISO = clean but needs light\n🔸 High ISO = bright but grainy\nRule: lowest ISO that still gives a sharp shot.",
+    "#photographytips #iso #nightphotography #camerasettings #learnphotography")
+tip(4, "Exposure triangle", ["Too dark or", "too bright?"], "Three settings fix it.",
+    "Aperture + shutter + ISO work together",
+    dict(type="compare", bad="Changing one setting and ignoring the other two", good="Open aperture, then set shutter, then raise ISO only if needed",
+         labels=["", ""]),
+    [("Aperture", "Light + background blur"), ("Shutter speed", "Light + motion"), ("ISO", "Light + grain")],
+    "Too dark or too bright? 📸\n\nThe EXPOSURE TRIANGLE: aperture, shutter speed and ISO all control light, and each has a side effect.\n🔸 Aperture → background blur\n🔸 Shutter → motion\n🔸 ISO → grain\nChange one, balance with another.",
+    "#photographytips #exposuretriangle #manualmode #learnphotography #camerasettings")
+tip(5, "Rule of thirds", ["Your subject is", "in the middle?"], "Try this instead.",
+    "Place it on a grid line or intersection",
+    dict(type="grid", labels=["Centered: static", "On a third: balanced, dynamic"], note="turn on the grid in your camera or phone"),
+    [("Portraits", "Eyes on the top line"), ("Landscapes", "Horizon on a line, not centre"), ("Street", "Subject walking into space")],
+    "Your subject is always in the middle? 🎯\n\nTry the RULE OF THIRDS: split the frame 3×3 and place your subject on a line or intersection.\nTurn on the grid in your camera/phone settings, it's free composition help.",
+    "#photographytips #ruleofthirds #composition #learnphotography #mobilephotography")
+tip(6, "Leading lines", ["How do pros make", "you look where", "they want?"], "Leading lines.",
+    "Roads, rails and walls guide the eye",
+    dict(type="lines", labels=["Find the lines", "Let them lead to your subject"], note="corners → subject = instant depth"),
+    [("Roads & rails", "Shoot from the middle, low"), ("Stairs & walls", "Diagonals add energy"), ("Shorelines", "Curves feel calm")],
+    "How do pros make you look exactly where they want? 👀\n\nLEADING LINES: roads, railway tracks, walls and bridges pull the eye straight to your subject.\nGet low, find the lines, put your subject where they meet.",
+    "#photographytips #leadinglines #composition #streetphotography #learnphotography")
+tip(7, "Golden hour", ["Same place,", "totally different", "photo. Why?"], "Timing.",
+    "The light changes all day",
+    dict(type="sky", values=["Midday", "Golden hour", "Blue hour"], labels=["Harsh midday light", "Soft golden / blue light"],
+         note="golden: ~1 hr after sunrise & before sunset"),
+    [("Golden hour", "Warm, soft, long shadows"), ("Blue hour", "Just after sunset, city lights"), ("Midday", "Find shade for portraits")],
+    "Same place, totally different photo. Why? 🌅\n\nTIMING. Golden hour (just after sunrise and before sunset) gives warm, soft light. Blue hour (just after sunset) is perfect for city lights.\nMidday? Move portraits into the shade.",
+    "#photographytips #goldenhour #bluehour #landscapephotography #indianphotography")
+tip(8, "Focal length", ["Why do selfies", "make your nose", "look bigger?"], "Focal length.",
+    "Wide lenses up close distort faces",
+    dict(type="focal", values=["24mm", "35mm", "50mm", "85mm"], labels=["Wide + close: distorted", "Longer lens: flattering"],
+         note="step back and zoom in for portraits"),
+    [("14 – 24mm", "Landscapes, architecture"), ("35 – 50mm", "Street, everyday"), ("85mm+", "Portraits")],
+    "Why do selfies make your nose look bigger? 🤳\n\nFOCAL LENGTH + distance. Wide lenses close to a face stretch features. Step back and use 50–85mm (or 2x/3x on your phone) for flattering portraits.",
+    "#photographytips #focallength #portraitphotography #85mm #learnphotography")
+tip(9, "Depth of field", ["3 ways to blur", "the background"], "No expensive lens needed.",
+    "How much of the photo is sharp",
+    dict(type="iris", values=["f/11", "f/5.6", "f/2.8", "f/1.8"], labels=["Deep: everything sharp", "Shallow: background melts"],
+         note="wider aperture · closer to subject · far background"),
+    [("1. Wider aperture", "Smaller f-number"), ("2. Get closer", "To your subject"), ("3. Move them away", "From the background")],
+    "3 ways to blur the background, no expensive lens needed 🎯\n\nDEPTH OF FIELD depends on:\n1️⃣ Aperture: smaller f-number\n2️⃣ Distance: get closer to your subject\n3️⃣ Background: move your subject away from it",
+    "#photographytips #depthoffield #bokeh #portraitphotography #learnphotography")
+tip(10, "White balance", ["Photos look too", "blue or orange?"], "Fix the white balance.",
+    "Tell the camera what white looks like",
+    dict(type="kelvin", values=["3200K", "4500K", "5600K", "7500K"], labels=["Low Kelvin: cooler", "High Kelvin: warmer"],
+         note="the K setting decides the colour of white"),
+    [("Tungsten (3200K)", "Indoor yellow bulbs"), ("Daylight (5600K)", "Sunny outdoors"), ("Shade (7500K)", "Cloudy & shade")],
+    "Photos look too blue or too orange? 🎨\n\nFix the WHITE BALANCE. Set it to match the light (tungsten indoors, daylight outside, shade on cloudy days) or shoot RAW and fix it later.",
+    "#photographytips #whitebalance #colorcorrection #learnphotography #camerasettings")
+tip(11, "Histogram", ["Your screen", "is lying to you."], "Read the histogram.",
+    "A graph of the dark and bright parts",
+    dict(type="histogram", labels=["Piled left: underexposed", "Piled right: highlights lost"],
+         note="red bars = detail lost for good"),
+    [("Bunched left", "Too dark: open up"), ("Bunched right", "Too bright: stop down"), ("Spread out", "Usually just right")],
+    "Your screen is lying to you 📊\n\nBright sun makes every photo look fine on the LCD. The HISTOGRAM doesn't lie: bars touching the left edge = lost shadows, right edge = blown highlights.",
+    "#photographytips #histogram #exposure #learnphotography #camerasettings")
+tip(12, "RAW vs JPEG", ["Should you shoot", "RAW or JPEG?"], "Here's the simple answer.",
+    "RAW keeps all the data for editing",
+    dict(type="compare", bad="JPEG: smaller files, but blown skies can't be recovered", good="RAW: big files, but you can rescue shadows, highlights and colour"),
+    [("JPEG", "Quick sharing, events"), ("RAW", "When you will edit"), ("RAW + JPEG", "Best of both")],
+    "RAW or JPEG? 🤔\n\nJPEG = small, ready to share, limited editing.\nRAW = big files with all the data: rescue shadows, highlights and white balance later.\nNot sure? Shoot RAW + JPEG.",
+    "#photographytips #rawvsjpeg #photoediting #lightroom #learnphotography")
+tip(13, "Framing", ["Make any photo", "look deeper"], "Use a natural frame.",
+    "Doors, windows and arches around your subject",
+    dict(type="compare", bad="Subject floating in an empty, flat background", good="Shoot through a door, window, arch or branches to frame it"),
+    [("Doorways & arches", "Temples and old forts"), ("Windows", "Inside looking out"), ("Leaves & branches", "Soft foreground frame")],
+    "Make any photo look deeper 🚪\n\nUse a NATURAL FRAME: shoot through doorways, windows, arches or branches. It adds depth and pulls the eye to your subject. India's temples and forts are full of them!",
+    "#photographytips #framing #composition #architecturephotography #indianphotography")
+tip(14, "Symmetry", ["The easiest", "wow shot?"], "Symmetry & reflections.",
+    "Centre it perfectly or use a reflection",
+    dict(type="compare", bad="Almost symmetric: slightly off-centre looks like a mistake", good="Perfectly centred: use the grid and a level horizon"),
+    [("Buildings", "Stand exactly in the middle"), ("Puddles", "Get low, phone near the water"), ("Lakes", "Calm morning = mirror")],
+    "The easiest wow shot? ✨\n\nSYMMETRY & REFLECTIONS. Stand dead centre, level your horizon, use the grid. After rain, get your phone close to a puddle for a mirror world.",
+    "#photographytips #symmetry #reflection #mobilephotography #architecturephotography")
+tip(15, "Phone focus trick", ["Phone photos", "too bright or dark?"], "Use this hidden control.",
+    "Tap to focus, then slide to set brightness",
+    dict(type="compare", bad="Shooting on auto and accepting a white sky", good="Tap your subject, then slide the sun icon down until the sky has colour"),
+    [("Tap", "Sets focus + exposure"), ("Slide", "Brighter or darker"), ("Long-press", "Locks it (AE/AF lock)")],
+    "Phone photos too bright or too dark? 📱\n\nTAP to focus on your subject, then SLIDE the sun icon to adjust brightness. Long-press to lock it. Pull it down for colourful skies and sunsets.",
+    "#mobilephotography #phonephotography #photographytips #iphonephotography #androidphotography")
+tip(16, "Night photography", ["Sharp photos", "at night?"], "Steady beats ISO.",
+    "Keep the camera still, use a long exposure",
+    dict(type="compare", bad="Handheld at night: shaky, blurry and full of grain", good="Tripod or wall, 2 s timer, low ISO, longer shutter: sharp and clean"),
+    [("Tripod or wall", "Keep it perfectly still"), ("2 s timer", "No shake from pressing"), ("ISO 100 – 400", "Longer shutter instead")],
+    "Sharp photos at night? 🌃\n\nKeep the camera STILL. Use a tripod (or a wall), a 2-second timer and low ISO with a longer shutter. Clean, sharp city nights without the grain.",
+    "#nightphotography #longexposure #photographytips #cityscape #indianphotography")
+tip(17, "Light trails", ["How to shoot", "light trails"], "From any flyover.",
+    "Slow shutter turns traffic into light",
+    dict(type="shutter", night=True, values=["1/30", "1 s", "5 s", "15 s"], labels=["Short: just cars", "Long: rivers of light"],
+         note="tripod · f/8 · ISO 100 · 5–15 seconds"),
+    [("Shutter", "5 – 15 seconds"), ("Aperture", "f/8 – f/11"), ("ISO", "100, on a tripod")],
+    "How to shoot light trails 🚦✨\n\nFind a flyover or roadside spot, tripod on, then:\n🔸 Shutter 5–15 s\n🔸 Aperture f/8–f/11\n🔸 ISO 100\nBlue hour gives the best sky.",
+    "#lighttrails #longexposure #nightphotography #photographytips #indianphotography")
+tip(18, "Window light", ["Studio-quality", "portraits at home?"], "Use a window.",
+    "Soft side light is the most flattering",
+    dict(type="compare", bad="Overhead room lights: shadows under eyes", good="Subject beside a window, turned slightly toward it"),
+    [("Side window", "Soft, natural portraits"), ("Curtain", "Diffuses harsh sun"), ("White sheet", "Bounce light into shadows")],
+    "Studio-quality portraits at home? 🪟\n\nTurn off the room lights and use a WINDOW. Put your subject beside it, turned slightly toward the light. Use a white sheet on the other side to soften shadows.",
+    "#portraitphotography #windowlight #naturallight #photographytips #learnphotography")
+tip(19, "Negative space", ["Want a calm,", "minimal photo?"], "Use empty space.",
+    "Let space around the subject tell the story",
+    dict(type="grid", space=True, labels=["Cluttered frame", "Small subject, lots of space"], note="sky, walls and water make great empty space"),
+    [("Sky", "Shoot from low"), ("Plain walls", "Street portraits"), ("Water", "Lone boat, lone person")],
+    "Want a calm, minimal photo? 🤍\n\nUse NEGATIVE SPACE: keep your subject small and leave lots of empty sky, wall or water around it. Less clutter = more feeling.",
+    "#minimalism #negativespace #composition #photographytips #minimalphotography")
+tip(20, "Silhouettes", ["Turn any sunset", "into art"], "Shoot a silhouette.",
+    "Expose for the bright sky, not the person",
+    dict(type="sky", silhouette=True, values=["Afternoon", "Sunset", "After sunset"], labels=["Subject lit, sky white", "Expose for the sky: silhouette"],
+         note="tap the sky to expose for it"),
+    [("Light behind", "Subject between you and sun"), ("Expose for sky", "Tap the bright area"), ("Clear shape", "Side profile, arms apart")],
+    "Turn any sunset into art 🌇\n\nSILHOUETTES: put your subject between you and the sunset, then expose for the SKY (tap the bright area on your phone). Clear side profiles work best.",
+    "#silhouette #sunsetphotography #photographytips #mobilephotography #indianphotography")
+tip(21, "Burst mode", ["Missing the", "perfect moment?"], "Use burst mode.",
+    "Shoot many frames, keep the best one",
+    dict(type="compare", bad="One single shot: eyes closed, moment missed", good="Burst of 10+ frames with a fast shutter: keep the perfect one"),
+    [("Kids & pets", "Burst + 1/500 s"), ("Sports", "Continuous AF + burst"), ("Phones", "Hold or swipe the shutter")],
+    "Missing the perfect moment? ⚡\n\nUse BURST MODE. Hold the shutter (or swipe it on your phone) and shoot many frames, then keep the best one. Pair it with a fast shutter speed.",
+    "#photographytips #burstmode #actionphotography #petphotography #learnphotography")
+tip(22, "Focus modes", ["Sharp photos of", "moving subjects?"], "Pick the right focus mode.",
+    "AF-S locks once, AF-C keeps tracking",
+    dict(type="compare", bad="AF-S on a running child: focus stays where they were", good="AF-C tracks the subject as it moves, every frame"),
+    [("AF-S / One-shot", "Still subjects, portraits"), ("AF-C / Servo", "Moving subjects, sports"), ("Manual", "Night, macro, through glass")],
+    "Sharp photos of moving subjects? 🎯\n\nAF-S (One-shot) locks focus once: great for still subjects.\nAF-C (Servo) keeps tracking: use it for kids, pets and sports.",
+    "#photographytips #autofocus #camerasettings #sportsphotography #learnphotography")
+tip(23, "Metering", ["Why does your", "camera get it wrong?"], "Check the metering mode.",
+    "How the camera measures brightness",
+    dict(type="compare", bad="Matrix metering a backlit face: the face goes dark", good="Spot metering on the face: face exposed right"),
+    [("Matrix / Evaluative", "Most everyday shots"), ("Centre-weighted", "Portraits in the middle"), ("Spot", "Backlight, stage, moon")],
+    "Why does your camera get exposure wrong? 🤔\n\nCheck the METERING MODE:\n🔸 Matrix: everyday scenes\n🔸 Centre-weighted: portraits\n🔸 Spot: backlit faces, stage shows, the moon",
+    "#photographytips #metering #exposure #camerasettings #learnphotography")
+tip(24, "Exposure +/-", ["The +/- button", "most people ignore"], "It fixes exposure in seconds.",
+    "Tell auto mode to go brighter or darker",
+    dict(type="histogram", balance=True, labels=["Auto: grey snow, grey night", "+/-: exactly as you saw it"],
+         note="+ for snow and beaches · - for night and stage"),
+    [("+1 to +2", "Snow, beaches, white walls"), ("-1 to -2", "Night, stage, dark scenes"), ("Phones", "Slide the sun icon")],
+    "The +/- button most people ignore ➕➖\n\nEXPOSURE COMPENSATION tells auto mode to go brighter or darker.\n🔸 +1 for snow, beaches, white walls\n🔸 -1 for night and stage shows",
+    "#photographytips #exposurecompensation #exposure #camerasettings #learnphotography")
+tip(25, "Bokeh on a budget", ["Blurry backgrounds", "with a kit lens?"], "Yes, here's how.",
+    "Zoom in, get close, far background",
+    dict(type="iris", values=["18mm", "35mm", "55mm", "55mm close"], labels=["Wide and far: busy", "Zoomed and close: creamy"],
+         note="zoom to the longest end · subject far from background"),
+    [("Zoom in", "Longest focal length"), ("Get close", "Fill the frame"), ("Background far", "Several metres behind")],
+    "Blurry backgrounds with a kit lens? Yes! 🌈\n\nZoom to the longest end (55mm), get close to your subject, and keep the background far behind them. Phone? Use Portrait mode or 2x and step back.",
+    "#bokeh #kitlens #photographytips #portraitphotography #learnphotography")
+tip(26, "Festival lights", ["Diya and festival", "lights look flat?"], "Try this.",
+    "Expose for the lights, keep the warmth",
+    dict(type="compare", bad="Flash on: harsh faces, diyas lose their glow", good="No flash, wide aperture, slight minus exposure: warm glow"),
+    [("Flash off", "Keep the real glow"), ("Wide aperture", "f/1.8 – f/2.8 for bokeh"), ("WB: Daylight", "Keeps it warm and golden")],
+    "Diya and festival lights look flat? 🪔✨\n\nTurn the FLASH OFF, open the aperture (f/1.8–f/2.8), go slightly minus exposure, and set white balance to daylight to keep the golden glow.",
+    "#festivalphotography #diwaliphotography #photographytips #indianphotography #bokeh")
+tip(27, "Street etiquette", ["Scared to do", "street photography?"], "Start like this.",
+    "Be respectful, be ready, be quick",
+    dict(type="compare", bad="Shoving a camera in a stranger's face", good="Smile, show them the photo, delete it if they ask"),
+    [("35mm lens", "Natural, close perspective"), ("Pre-set settings", "1/500, f/8, auto ISO"), ("Ask & share", "Respect comes first")],
+    "Scared to start street photography? 🚶\n\nUse a 35mm view, pre-set 1/500 s · f/8 · auto ISO, and always be respectful: smile, show people the photo, and delete it if they ask.",
+    "#streetphotography #photographytips #indianstreetphotography #35mm #learnphotography")
+tip(28, "Colour contrast", ["Why do some photos", "just pop?"], "Complementary colours.",
+    "Opposite colours make each other stronger",
+    dict(type="compare", bad="Everything the same colour: the subject disappears", good="Opposites: orange vs blue, red vs green, yellow vs purple"),
+    [("Orange + blue", "Sunset skin vs sky"), ("Red + green", "Saree in a garden"), ("Yellow + purple", "Flowers, evening sky")],
+    "Why do some photos just pop? 🎨\n\nCOMPLEMENTARY COLOURS: opposites on the colour wheel make each other stronger. Orange + blue, red + green, yellow + purple. Look for them before you shoot.",
+    "#colortheory #photographytips #composition #colorgrading #learnphotography")
+tip(29, "Editing order", ["Editing in the", "wrong order?"], "Use this sequence.",
+    "Fix light first, then colour, then style",
+    dict(type="histogram", balance=True, labels=["Random sliders: muddy", "Right order: clean edit"],
+         note="exposure → contrast → highlights/shadows → colour"),
+    [("1. Exposure", "Overall brightness"), ("2. Highlights / shadows", "Recover detail"), ("3. Colour & WB", "Then style it")],
+    "Editing in the wrong order? ✂️\n\nUse this sequence in Lightroom/Snapseed:\n1️⃣ Crop & straighten\n2️⃣ Exposure & contrast\n3️⃣ Highlights & shadows\n4️⃣ White balance & colour\n5️⃣ Presets & sharpening last",
+    "#photoediting #lightroom #snapseed #photographytips #editingtips")
+tip(30, "Common mistakes", ["3 mistakes that", "ruin good photos"], "Fix them today.",
+    "Small fixes, big difference",
+    dict(type="compare", bad="Crooked horizons, cut-off feet and busy backgrounds", good="Level the horizon, crop at joints wisely, check the background"),
+    [("Crooked horizon", "Turn on the level"), ("Cut at joints", "Crop mid-thigh, not knees"), ("Busy background", "Move or blur it")],
+    "3 mistakes that ruin good photos ❌\n\n1️⃣ Crooked horizons: turn on the level\n2️⃣ Cropping at joints: never at knees or ankles\n3️⃣ Busy backgrounds: move your feet or blur them\nWhich one do you do? 👇",
+    "#photographytips #photographymistakes #composition #learnphotography #indianphotography")
+for t in T: t["caption"] = t["caption"] + "\n\n" + CTA + "\n\n" + t["hashtags"]
+json.dump(T, open("tips.json", "w"), indent=1, ensure_ascii=False)
+print(len(T), "tips; caption max len", max(len(t["caption"]) for t in T))

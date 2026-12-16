@@ -1,0 +1,1039 @@
+[
+ {
+  "id": 2,
+  "title": "Shutter speed",
+  "hook": [
+   "Frozen action or",
+   "dreamy motion blur?"
+  ],
+  "tease": "Shutter speed decides.",
+  "subtitle": "How long your sensor sees the light",
+  "demo": {
+   "type": "shutter",
+   "values": [
+    "1/1000",
+    "1/250",
+    "1/60",
+    "1/15"
+   ],
+   "labels": [
+    "Fast: motion frozen",
+    "Slow: motion blur"
+   ],
+   "note": "fast = sharp action · slow = blur and more light"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "1/1000 s+",
+    "Sports, birds, kids"
+   ],
+   [
+    "1/125 – 1/250 s",
+    "Street & everyday"
+   ],
+   [
+    "1/30 s & slower",
+    "Blur effects (use a tripod)"
+   ]
+  ],
+  "caption": "Frozen action or dreamy motion blur? 🚗💨\n\nIt's SHUTTER SPEED: how long the sensor sees light.\n🔸 Fast (1/1000) = motion frozen\n🔸 Slow (1/15) = motion blur + brighter photo\nTip: handheld, stay faster than 1/focal length.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #shutterspeed #camerasettings #learnphotography #indianphotography",
+  "hashtags": "#photographytips #shutterspeed #camerasettings #learnphotography #indianphotography"
+ },
+ {
+  "id": 3,
+  "title": "ISO",
+  "hook": [
+   "Why do night photos",
+   "look grainy?"
+  ],
+  "tease": "Blame (or thank) ISO.",
+  "subtitle": "Brightens the photo, but adds grain",
+  "demo": {
+   "type": "iso",
+   "values": [
+    "ISO 100",
+    "ISO 400",
+    "ISO 1600",
+    "ISO 6400"
+   ],
+   "labels": [
+    "Low ISO: clean, darker",
+    "High ISO: bright, grainy"
+   ],
+   "note": "raise ISO last, after aperture and shutter"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "ISO 100 – 200",
+    "Bright daylight"
+   ],
+   [
+    "ISO 400 – 800",
+    "Indoors, cloudy"
+   ],
+   [
+    "ISO 1600+",
+    "Night & concerts"
+   ]
+  ],
+  "caption": "Why do night photos look grainy? 🌙\n\nISO brightens your photo but adds noise (grain).\n🔸 Low ISO = clean but needs light\n🔸 High ISO = bright but grainy\nRule: lowest ISO that still gives a sharp shot.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #iso #nightphotography #camerasettings #learnphotography",
+  "hashtags": "#photographytips #iso #nightphotography #camerasettings #learnphotography"
+ },
+ {
+  "id": 4,
+  "title": "Exposure triangle",
+  "hook": [
+   "Too dark or",
+   "too bright?"
+  ],
+  "tease": "Three settings fix it.",
+  "subtitle": "Aperture + shutter + ISO work together",
+  "demo": {
+   "type": "compare",
+   "bad": "Changing one setting and ignoring the other two",
+   "good": "Open aperture, then set shutter, then raise ISO only if needed",
+   "labels": [
+    "",
+    ""
+   ]
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Aperture",
+    "Light + background blur"
+   ],
+   [
+    "Shutter speed",
+    "Light + motion"
+   ],
+   [
+    "ISO",
+    "Light + grain"
+   ]
+  ],
+  "caption": "Too dark or too bright? 📸\n\nThe EXPOSURE TRIANGLE: aperture, shutter speed and ISO all control light, and each has a side effect.\n🔸 Aperture → background blur\n🔸 Shutter → motion\n🔸 ISO → grain\nChange one, balance with another.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #exposuretriangle #manualmode #learnphotography #camerasettings",
+  "hashtags": "#photographytips #exposuretriangle #manualmode #learnphotography #camerasettings"
+ },
+ {
+  "id": 5,
+  "title": "Rule of thirds",
+  "hook": [
+   "Your subject is",
+   "in the middle?"
+  ],
+  "tease": "Try this instead.",
+  "subtitle": "Place it on a grid line or intersection",
+  "demo": {
+   "type": "grid",
+   "labels": [
+    "Centered: static",
+    "On a third: balanced, dynamic"
+   ],
+   "note": "turn on the grid in your camera or phone"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Portraits",
+    "Eyes on the top line"
+   ],
+   [
+    "Landscapes",
+    "Horizon on a line, not centre"
+   ],
+   [
+    "Street",
+    "Subject walking into space"
+   ]
+  ],
+  "caption": "Your subject is always in the middle? 🎯\n\nTry the RULE OF THIRDS: split the frame 3×3 and place your subject on a line or intersection.\nTurn on the grid in your camera/phone settings, it's free composition help.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #ruleofthirds #composition #learnphotography #mobilephotography",
+  "hashtags": "#photographytips #ruleofthirds #composition #learnphotography #mobilephotography"
+ },
+ {
+  "id": 6,
+  "title": "Leading lines",
+  "hook": [
+   "How do pros make",
+   "you look where",
+   "they want?"
+  ],
+  "tease": "Leading lines.",
+  "subtitle": "Roads, rails and walls guide the eye",
+  "demo": {
+   "type": "lines",
+   "labels": [
+    "Find the lines",
+    "Let them lead to your subject"
+   ],
+   "note": "corners → subject = instant depth"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Roads & rails",
+    "Shoot from the middle, low"
+   ],
+   [
+    "Stairs & walls",
+    "Diagonals add energy"
+   ],
+   [
+    "Shorelines",
+    "Curves feel calm"
+   ]
+  ],
+  "caption": "How do pros make you look exactly where they want? 👀\n\nLEADING LINES: roads, railway tracks, walls and bridges pull the eye straight to your subject.\nGet low, find the lines, put your subject where they meet.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #leadinglines #composition #streetphotography #learnphotography",
+  "hashtags": "#photographytips #leadinglines #composition #streetphotography #learnphotography"
+ },
+ {
+  "id": 7,
+  "title": "Golden hour",
+  "hook": [
+   "Same place,",
+   "totally different",
+   "photo. Why?"
+  ],
+  "tease": "Timing.",
+  "subtitle": "The light changes all day",
+  "demo": {
+   "type": "sky",
+   "values": [
+    "Midday",
+    "Golden hour",
+    "Blue hour"
+   ],
+   "labels": [
+    "Harsh midday light",
+    "Soft golden / blue light"
+   ],
+   "note": "golden: ~1 hr after sunrise & before sunset"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Golden hour",
+    "Warm, soft, long shadows"
+   ],
+   [
+    "Blue hour",
+    "Just after sunset, city lights"
+   ],
+   [
+    "Midday",
+    "Find shade for portraits"
+   ]
+  ],
+  "caption": "Same place, totally different photo. Why? 🌅\n\nTIMING. Golden hour (just after sunrise and before sunset) gives warm, soft light. Blue hour (just after sunset) is perfect for city lights.\nMidday? Move portraits into the shade.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #goldenhour #bluehour #landscapephotography #indianphotography",
+  "hashtags": "#photographytips #goldenhour #bluehour #landscapephotography #indianphotography"
+ },
+ {
+  "id": 8,
+  "title": "Focal length",
+  "hook": [
+   "Why do selfies",
+   "make your nose",
+   "look bigger?"
+  ],
+  "tease": "Focal length.",
+  "subtitle": "Wide lenses up close distort faces",
+  "demo": {
+   "type": "focal",
+   "values": [
+    "24mm",
+    "35mm",
+    "50mm",
+    "85mm"
+   ],
+   "labels": [
+    "Wide + close: distorted",
+    "Longer lens: flattering"
+   ],
+   "note": "step back and zoom in for portraits"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "14 – 24mm",
+    "Landscapes, architecture"
+   ],
+   [
+    "35 – 50mm",
+    "Street, everyday"
+   ],
+   [
+    "85mm+",
+    "Portraits"
+   ]
+  ],
+  "caption": "Why do selfies make your nose look bigger? 🤳\n\nFOCAL LENGTH + distance. Wide lenses close to a face stretch features. Step back and use 50–85mm (or 2x/3x on your phone) for flattering portraits.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #focallength #portraitphotography #85mm #learnphotography",
+  "hashtags": "#photographytips #focallength #portraitphotography #85mm #learnphotography"
+ },
+ {
+  "id": 9,
+  "title": "Depth of field",
+  "hook": [
+   "3 ways to blur",
+   "the background"
+  ],
+  "tease": "No expensive lens needed.",
+  "subtitle": "How much of the photo is sharp",
+  "demo": {
+   "type": "iris",
+   "values": [
+    "f/11",
+    "f/5.6",
+    "f/2.8",
+    "f/1.8"
+   ],
+   "labels": [
+    "Deep: everything sharp",
+    "Shallow: background melts"
+   ],
+   "note": "wider aperture · closer to subject · far background"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "1. Wider aperture",
+    "Smaller f-number"
+   ],
+   [
+    "2. Get closer",
+    "To your subject"
+   ],
+   [
+    "3. Move them away",
+    "From the background"
+   ]
+  ],
+  "caption": "3 ways to blur the background, no expensive lens needed 🎯\n\nDEPTH OF FIELD depends on:\n1️⃣ Aperture: smaller f-number\n2️⃣ Distance: get closer to your subject\n3️⃣ Background: move your subject away from it\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #depthoffield #bokeh #portraitphotography #learnphotography",
+  "hashtags": "#photographytips #depthoffield #bokeh #portraitphotography #learnphotography"
+ },
+ {
+  "id": 10,
+  "title": "White balance",
+  "hook": [
+   "Photos look too",
+   "blue or orange?"
+  ],
+  "tease": "Fix the white balance.",
+  "subtitle": "Tell the camera what white looks like",
+  "demo": {
+   "type": "kelvin",
+   "values": [
+    "3200K",
+    "4500K",
+    "5600K",
+    "7500K"
+   ],
+   "labels": [
+    "Low Kelvin: cooler",
+    "High Kelvin: warmer"
+   ],
+   "note": "the K setting decides the colour of white"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Tungsten (3200K)",
+    "Indoor yellow bulbs"
+   ],
+   [
+    "Daylight (5600K)",
+    "Sunny outdoors"
+   ],
+   [
+    "Shade (7500K)",
+    "Cloudy & shade"
+   ]
+  ],
+  "caption": "Photos look too blue or too orange? 🎨\n\nFix the WHITE BALANCE. Set it to match the light (tungsten indoors, daylight outside, shade on cloudy days) or shoot RAW and fix it later.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #whitebalance #colorcorrection #learnphotography #camerasettings",
+  "hashtags": "#photographytips #whitebalance #colorcorrection #learnphotography #camerasettings"
+ },
+ {
+  "id": 11,
+  "title": "Histogram",
+  "hook": [
+   "Your screen",
+   "is lying to you."
+  ],
+  "tease": "Read the histogram.",
+  "subtitle": "A graph of the dark and bright parts",
+  "demo": {
+   "type": "histogram",
+   "labels": [
+    "Piled left: underexposed",
+    "Piled right: highlights lost"
+   ],
+   "note": "red bars = detail lost for good"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Bunched left",
+    "Too dark: open up"
+   ],
+   [
+    "Bunched right",
+    "Too bright: stop down"
+   ],
+   [
+    "Spread out",
+    "Usually just right"
+   ]
+  ],
+  "caption": "Your screen is lying to you 📊\n\nBright sun makes every photo look fine on the LCD. The HISTOGRAM doesn't lie: bars touching the left edge = lost shadows, right edge = blown highlights.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #histogram #exposure #learnphotography #camerasettings",
+  "hashtags": "#photographytips #histogram #exposure #learnphotography #camerasettings"
+ },
+ {
+  "id": 12,
+  "title": "RAW vs JPEG",
+  "hook": [
+   "Should you shoot",
+   "RAW or JPEG?"
+  ],
+  "tease": "Here's the simple answer.",
+  "subtitle": "RAW keeps all the data for editing",
+  "demo": {
+   "type": "compare",
+   "bad": "JPEG: smaller files, but blown skies can't be recovered",
+   "good": "RAW: big files, but you can rescue shadows, highlights and colour"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "JPEG",
+    "Quick sharing, events"
+   ],
+   [
+    "RAW",
+    "When you will edit"
+   ],
+   [
+    "RAW + JPEG",
+    "Best of both"
+   ]
+  ],
+  "caption": "RAW or JPEG? 🤔\n\nJPEG = small, ready to share, limited editing.\nRAW = big files with all the data: rescue shadows, highlights and white balance later.\nNot sure? Shoot RAW + JPEG.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #rawvsjpeg #photoediting #lightroom #learnphotography",
+  "hashtags": "#photographytips #rawvsjpeg #photoediting #lightroom #learnphotography"
+ },
+ {
+  "id": 13,
+  "title": "Framing",
+  "hook": [
+   "Make any photo",
+   "look deeper"
+  ],
+  "tease": "Use a natural frame.",
+  "subtitle": "Doors, windows and arches around your subject",
+  "demo": {
+   "type": "compare",
+   "bad": "Subject floating in an empty, flat background",
+   "good": "Shoot through a door, window, arch or branches to frame it"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Doorways & arches",
+    "Temples and old forts"
+   ],
+   [
+    "Windows",
+    "Inside looking out"
+   ],
+   [
+    "Leaves & branches",
+    "Soft foreground frame"
+   ]
+  ],
+  "caption": "Make any photo look deeper 🚪\n\nUse a NATURAL FRAME: shoot through doorways, windows, arches or branches. It adds depth and pulls the eye to your subject. India's temples and forts are full of them!\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #framing #composition #architecturephotography #indianphotography",
+  "hashtags": "#photographytips #framing #composition #architecturephotography #indianphotography"
+ },
+ {
+  "id": 14,
+  "title": "Symmetry",
+  "hook": [
+   "The easiest",
+   "wow shot?"
+  ],
+  "tease": "Symmetry & reflections.",
+  "subtitle": "Centre it perfectly or use a reflection",
+  "demo": {
+   "type": "compare",
+   "bad": "Almost symmetric: slightly off-centre looks like a mistake",
+   "good": "Perfectly centred: use the grid and a level horizon"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Buildings",
+    "Stand exactly in the middle"
+   ],
+   [
+    "Puddles",
+    "Get low, phone near the water"
+   ],
+   [
+    "Lakes",
+    "Calm morning = mirror"
+   ]
+  ],
+  "caption": "The easiest wow shot? ✨\n\nSYMMETRY & REFLECTIONS. Stand dead centre, level your horizon, use the grid. After rain, get your phone close to a puddle for a mirror world.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #symmetry #reflection #mobilephotography #architecturephotography",
+  "hashtags": "#photographytips #symmetry #reflection #mobilephotography #architecturephotography"
+ },
+ {
+  "id": 15,
+  "title": "Phone focus trick",
+  "hook": [
+   "Phone photos",
+   "too bright or dark?"
+  ],
+  "tease": "Use this hidden control.",
+  "subtitle": "Tap to focus, then slide to set brightness",
+  "demo": {
+   "type": "compare",
+   "bad": "Shooting on auto and accepting a white sky",
+   "good": "Tap your subject, then slide the sun icon down until the sky has colour"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Tap",
+    "Sets focus + exposure"
+   ],
+   [
+    "Slide",
+    "Brighter or darker"
+   ],
+   [
+    "Long-press",
+    "Locks it (AE/AF lock)"
+   ]
+  ],
+  "caption": "Phone photos too bright or too dark? 📱\n\nTAP to focus on your subject, then SLIDE the sun icon to adjust brightness. Long-press to lock it. Pull it down for colourful skies and sunsets.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#mobilephotography #phonephotography #photographytips #iphonephotography #androidphotography",
+  "hashtags": "#mobilephotography #phonephotography #photographytips #iphonephotography #androidphotography"
+ },
+ {
+  "id": 16,
+  "title": "Night photography",
+  "hook": [
+   "Sharp photos",
+   "at night?"
+  ],
+  "tease": "Steady beats ISO.",
+  "subtitle": "Keep the camera still, use a long exposure",
+  "demo": {
+   "type": "compare",
+   "bad": "Handheld at night: shaky, blurry and full of grain",
+   "good": "Tripod or wall, 2 s timer, low ISO, longer shutter: sharp and clean"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Tripod or wall",
+    "Keep it perfectly still"
+   ],
+   [
+    "2 s timer",
+    "No shake from pressing"
+   ],
+   [
+    "ISO 100 – 400",
+    "Longer shutter instead"
+   ]
+  ],
+  "caption": "Sharp photos at night? 🌃\n\nKeep the camera STILL. Use a tripod (or a wall), a 2-second timer and low ISO with a longer shutter. Clean, sharp city nights without the grain.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#nightphotography #longexposure #photographytips #cityscape #indianphotography",
+  "hashtags": "#nightphotography #longexposure #photographytips #cityscape #indianphotography"
+ },
+ {
+  "id": 17,
+  "title": "Light trails",
+  "hook": [
+   "How to shoot",
+   "light trails"
+  ],
+  "tease": "From any flyover.",
+  "subtitle": "Slow shutter turns traffic into light",
+  "demo": {
+   "type": "shutter",
+   "night": true,
+   "values": [
+    "1/30",
+    "1 s",
+    "5 s",
+    "15 s"
+   ],
+   "labels": [
+    "Short: just cars",
+    "Long: rivers of light"
+   ],
+   "note": "tripod · f/8 · ISO 100 · 5–15 seconds"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Shutter",
+    "5 – 15 seconds"
+   ],
+   [
+    "Aperture",
+    "f/8 – f/11"
+   ],
+   [
+    "ISO",
+    "100, on a tripod"
+   ]
+  ],
+  "caption": "How to shoot light trails 🚦✨\n\nFind a flyover or roadside spot, tripod on, then:\n🔸 Shutter 5–15 s\n🔸 Aperture f/8–f/11\n🔸 ISO 100\nBlue hour gives the best sky.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#lighttrails #longexposure #nightphotography #photographytips #indianphotography",
+  "hashtags": "#lighttrails #longexposure #nightphotography #photographytips #indianphotography"
+ },
+ {
+  "id": 18,
+  "title": "Window light",
+  "hook": [
+   "Studio-quality",
+   "portraits at home?"
+  ],
+  "tease": "Use a window.",
+  "subtitle": "Soft side light is the most flattering",
+  "demo": {
+   "type": "compare",
+   "bad": "Overhead room lights: shadows under eyes",
+   "good": "Subject beside a window, turned slightly toward it"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Side window",
+    "Soft, natural portraits"
+   ],
+   [
+    "Curtain",
+    "Diffuses harsh sun"
+   ],
+   [
+    "White sheet",
+    "Bounce light into shadows"
+   ]
+  ],
+  "caption": "Studio-quality portraits at home? 🪟\n\nTurn off the room lights and use a WINDOW. Put your subject beside it, turned slightly toward the light. Use a white sheet on the other side to soften shadows.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#portraitphotography #windowlight #naturallight #photographytips #learnphotography",
+  "hashtags": "#portraitphotography #windowlight #naturallight #photographytips #learnphotography"
+ },
+ {
+  "id": 19,
+  "title": "Negative space",
+  "hook": [
+   "Want a calm,",
+   "minimal photo?"
+  ],
+  "tease": "Use empty space.",
+  "subtitle": "Let space around the subject tell the story",
+  "demo": {
+   "type": "grid",
+   "space": true,
+   "labels": [
+    "Cluttered frame",
+    "Small subject, lots of space"
+   ],
+   "note": "sky, walls and water make great empty space"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Sky",
+    "Shoot from low"
+   ],
+   [
+    "Plain walls",
+    "Street portraits"
+   ],
+   [
+    "Water",
+    "Lone boat, lone person"
+   ]
+  ],
+  "caption": "Want a calm, minimal photo? 🤍\n\nUse NEGATIVE SPACE: keep your subject small and leave lots of empty sky, wall or water around it. Less clutter = more feeling.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#minimalism #negativespace #composition #photographytips #minimalphotography",
+  "hashtags": "#minimalism #negativespace #composition #photographytips #minimalphotography"
+ },
+ {
+  "id": 20,
+  "title": "Silhouettes",
+  "hook": [
+   "Turn any sunset",
+   "into art"
+  ],
+  "tease": "Shoot a silhouette.",
+  "subtitle": "Expose for the bright sky, not the person",
+  "demo": {
+   "type": "sky",
+   "silhouette": true,
+   "values": [
+    "Afternoon",
+    "Sunset",
+    "After sunset"
+   ],
+   "labels": [
+    "Subject lit, sky white",
+    "Expose for the sky: silhouette"
+   ],
+   "note": "tap the sky to expose for it"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Light behind",
+    "Subject between you and sun"
+   ],
+   [
+    "Expose for sky",
+    "Tap the bright area"
+   ],
+   [
+    "Clear shape",
+    "Side profile, arms apart"
+   ]
+  ],
+  "caption": "Turn any sunset into art 🌇\n\nSILHOUETTES: put your subject between you and the sunset, then expose for the SKY (tap the bright area on your phone). Clear side profiles work best.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#silhouette #sunsetphotography #photographytips #mobilephotography #indianphotography",
+  "hashtags": "#silhouette #sunsetphotography #photographytips #mobilephotography #indianphotography"
+ },
+ {
+  "id": 21,
+  "title": "Burst mode",
+  "hook": [
+   "Missing the",
+   "perfect moment?"
+  ],
+  "tease": "Use burst mode.",
+  "subtitle": "Shoot many frames, keep the best one",
+  "demo": {
+   "type": "compare",
+   "bad": "One single shot: eyes closed, moment missed",
+   "good": "Burst of 10+ frames with a fast shutter: keep the perfect one"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Kids & pets",
+    "Burst + 1/500 s"
+   ],
+   [
+    "Sports",
+    "Continuous AF + burst"
+   ],
+   [
+    "Phones",
+    "Hold or swipe the shutter"
+   ]
+  ],
+  "caption": "Missing the perfect moment? ⚡\n\nUse BURST MODE. Hold the shutter (or swipe it on your phone) and shoot many frames, then keep the best one. Pair it with a fast shutter speed.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #burstmode #actionphotography #petphotography #learnphotography",
+  "hashtags": "#photographytips #burstmode #actionphotography #petphotography #learnphotography"
+ },
+ {
+  "id": 22,
+  "title": "Focus modes",
+  "hook": [
+   "Sharp photos of",
+   "moving subjects?"
+  ],
+  "tease": "Pick the right focus mode.",
+  "subtitle": "AF-S locks once, AF-C keeps tracking",
+  "demo": {
+   "type": "compare",
+   "bad": "AF-S on a running child: focus stays where they were",
+   "good": "AF-C tracks the subject as it moves, every frame"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "AF-S / One-shot",
+    "Still subjects, portraits"
+   ],
+   [
+    "AF-C / Servo",
+    "Moving subjects, sports"
+   ],
+   [
+    "Manual",
+    "Night, macro, through glass"
+   ]
+  ],
+  "caption": "Sharp photos of moving subjects? 🎯\n\nAF-S (One-shot) locks focus once: great for still subjects.\nAF-C (Servo) keeps tracking: use it for kids, pets and sports.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #autofocus #camerasettings #sportsphotography #learnphotography",
+  "hashtags": "#photographytips #autofocus #camerasettings #sportsphotography #learnphotography"
+ },
+ {
+  "id": 23,
+  "title": "Metering",
+  "hook": [
+   "Why does your",
+   "camera get it wrong?"
+  ],
+  "tease": "Check the metering mode.",
+  "subtitle": "How the camera measures brightness",
+  "demo": {
+   "type": "compare",
+   "bad": "Matrix metering a backlit face: the face goes dark",
+   "good": "Spot metering on the face: face exposed right"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Matrix / Evaluative",
+    "Most everyday shots"
+   ],
+   [
+    "Centre-weighted",
+    "Portraits in the middle"
+   ],
+   [
+    "Spot",
+    "Backlight, stage, moon"
+   ]
+  ],
+  "caption": "Why does your camera get exposure wrong? 🤔\n\nCheck the METERING MODE:\n🔸 Matrix: everyday scenes\n🔸 Centre-weighted: portraits\n🔸 Spot: backlit faces, stage shows, the moon\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #metering #exposure #camerasettings #learnphotography",
+  "hashtags": "#photographytips #metering #exposure #camerasettings #learnphotography"
+ },
+ {
+  "id": 24,
+  "title": "Exposure +/-",
+  "hook": [
+   "The +/- button",
+   "most people ignore"
+  ],
+  "tease": "It fixes exposure in seconds.",
+  "subtitle": "Tell auto mode to go brighter or darker",
+  "demo": {
+   "type": "histogram",
+   "balance": true,
+   "labels": [
+    "Auto: grey snow, grey night",
+    "+/-: exactly as you saw it"
+   ],
+   "note": "+ for snow and beaches · - for night and stage"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "+1 to +2",
+    "Snow, beaches, white walls"
+   ],
+   [
+    "-1 to -2",
+    "Night, stage, dark scenes"
+   ],
+   [
+    "Phones",
+    "Slide the sun icon"
+   ]
+  ],
+  "caption": "The +/- button most people ignore ➕➖\n\nEXPOSURE COMPENSATION tells auto mode to go brighter or darker.\n🔸 +1 for snow, beaches, white walls\n🔸 -1 for night and stage shows\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #exposurecompensation #exposure #camerasettings #learnphotography",
+  "hashtags": "#photographytips #exposurecompensation #exposure #camerasettings #learnphotography"
+ },
+ {
+  "id": 25,
+  "title": "Bokeh on a budget",
+  "hook": [
+   "Blurry backgrounds",
+   "with a kit lens?"
+  ],
+  "tease": "Yes, here's how.",
+  "subtitle": "Zoom in, get close, far background",
+  "demo": {
+   "type": "iris",
+   "values": [
+    "18mm",
+    "35mm",
+    "55mm",
+    "55mm close"
+   ],
+   "labels": [
+    "Wide and far: busy",
+    "Zoomed and close: creamy"
+   ],
+   "note": "zoom to the longest end · subject far from background"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Zoom in",
+    "Longest focal length"
+   ],
+   [
+    "Get close",
+    "Fill the frame"
+   ],
+   [
+    "Background far",
+    "Several metres behind"
+   ]
+  ],
+  "caption": "Blurry backgrounds with a kit lens? Yes! 🌈\n\nZoom to the longest end (55mm), get close to your subject, and keep the background far behind them. Phone? Use Portrait mode or 2x and step back.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#bokeh #kitlens #photographytips #portraitphotography #learnphotography",
+  "hashtags": "#bokeh #kitlens #photographytips #portraitphotography #learnphotography"
+ },
+ {
+  "id": 26,
+  "title": "Festival lights",
+  "hook": [
+   "Diya and festival",
+   "lights look flat?"
+  ],
+  "tease": "Try this.",
+  "subtitle": "Expose for the lights, keep the warmth",
+  "demo": {
+   "type": "compare",
+   "bad": "Flash on: harsh faces, diyas lose their glow",
+   "good": "No flash, wide aperture, slight minus exposure: warm glow"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Flash off",
+    "Keep the real glow"
+   ],
+   [
+    "Wide aperture",
+    "f/1.8 – f/2.8 for bokeh"
+   ],
+   [
+    "WB: Daylight",
+    "Keeps it warm and golden"
+   ]
+  ],
+  "caption": "Diya and festival lights look flat? 🪔✨\n\nTurn the FLASH OFF, open the aperture (f/1.8–f/2.8), go slightly minus exposure, and set white balance to daylight to keep the golden glow.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#festivalphotography #diwaliphotography #photographytips #indianphotography #bokeh",
+  "hashtags": "#festivalphotography #diwaliphotography #photographytips #indianphotography #bokeh"
+ },
+ {
+  "id": 27,
+  "title": "Street etiquette",
+  "hook": [
+   "Scared to do",
+   "street photography?"
+  ],
+  "tease": "Start like this.",
+  "subtitle": "Be respectful, be ready, be quick",
+  "demo": {
+   "type": "compare",
+   "bad": "Shoving a camera in a stranger's face",
+   "good": "Smile, show them the photo, delete it if they ask"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "35mm lens",
+    "Natural, close perspective"
+   ],
+   [
+    "Pre-set settings",
+    "1/500, f/8, auto ISO"
+   ],
+   [
+    "Ask & share",
+    "Respect comes first"
+   ]
+  ],
+  "caption": "Scared to start street photography? 🚶\n\nUse a 35mm view, pre-set 1/500 s · f/8 · auto ISO, and always be respectful: smile, show people the photo, and delete it if they ask.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#streetphotography #photographytips #indianstreetphotography #35mm #learnphotography",
+  "hashtags": "#streetphotography #photographytips #indianstreetphotography #35mm #learnphotography"
+ },
+ {
+  "id": 28,
+  "title": "Colour contrast",
+  "hook": [
+   "Why do some photos",
+   "just pop?"
+  ],
+  "tease": "Complementary colours.",
+  "subtitle": "Opposite colours make each other stronger",
+  "demo": {
+   "type": "compare",
+   "bad": "Everything the same colour: the subject disappears",
+   "good": "Opposites: orange vs blue, red vs green, yellow vs purple"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Orange + blue",
+    "Sunset skin vs sky"
+   ],
+   [
+    "Red + green",
+    "Saree in a garden"
+   ],
+   [
+    "Yellow + purple",
+    "Flowers, evening sky"
+   ]
+  ],
+  "caption": "Why do some photos just pop? 🎨\n\nCOMPLEMENTARY COLOURS: opposites on the colour wheel make each other stronger. Orange + blue, red + green, yellow + purple. Look for them before you shoot.\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#colortheory #photographytips #composition #colorgrading #learnphotography",
+  "hashtags": "#colortheory #photographytips #composition #colorgrading #learnphotography"
+ },
+ {
+  "id": 29,
+  "title": "Editing order",
+  "hook": [
+   "Editing in the",
+   "wrong order?"
+  ],
+  "tease": "Use this sequence.",
+  "subtitle": "Fix light first, then colour, then style",
+  "demo": {
+   "type": "histogram",
+   "balance": true,
+   "labels": [
+    "Random sliders: muddy",
+    "Right order: clean edit"
+   ],
+   "note": "exposure → contrast → highlights/shadows → colour"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "1. Exposure",
+    "Overall brightness"
+   ],
+   [
+    "2. Highlights / shadows",
+    "Recover detail"
+   ],
+   [
+    "3. Colour & WB",
+    "Then style it"
+   ]
+  ],
+  "caption": "Editing in the wrong order? ✂️\n\nUse this sequence in Lightroom/Snapseed:\n1️⃣ Crop & straighten\n2️⃣ Exposure & contrast\n3️⃣ Highlights & shadows\n4️⃣ White balance & colour\n5️⃣ Presets & sharpening last\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photoediting #lightroom #snapseed #photographytips #editingtips",
+  "hashtags": "#photoediting #lightroom #snapseed #photographytips #editingtips"
+ },
+ {
+  "id": 30,
+  "title": "Common mistakes",
+  "hook": [
+   "3 mistakes that",
+   "ruin good photos"
+  ],
+  "tease": "Fix them today.",
+  "subtitle": "Small fixes, big difference",
+  "demo": {
+   "type": "compare",
+   "bad": "Crooked horizons, cut-off feet and busy backgrounds",
+   "good": "Level the horizon, crop at joints wisely, check the background"
+  },
+  "cheat_title": "Cheat sheet",
+  "cheat": [
+   [
+    "Crooked horizon",
+    "Turn on the level"
+   ],
+   [
+    "Cut at joints",
+    "Crop mid-thigh, not knees"
+   ],
+   [
+    "Busy background",
+    "Move or blur it"
+   ]
+  ],
+  "caption": "3 mistakes that ruin good photos ❌\n\n1️⃣ Crooked horizons: turn on the level\n2️⃣ Cropping at joints: never at knees or ankles\n3️⃣ Busy backgrounds: move your feet or blur them\nWhich one do you do? 👇\n\n💾 Save this for your next shoot & follow @shutterlensphotography for a new photo tip every day.\n\n#photographytips #photographymistakes #composition #learnphotography #indianphotography",
+  "hashtags": "#photographytips #photographymistakes #composition #learnphotography #indianphotography"
+ }
+]

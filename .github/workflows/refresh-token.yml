@@ -1,0 +1,31 @@
+name: Refresh Instagram token
+
+# Instagram tokens last 60 days. This renews the token every week and saves the new one,
+# using the GH_PAT secret (a GitHub token allowed to edit this repository's secrets).
+on:
+  schedule:
+    - cron: "20 4 * * 1"   # Mondays 9:50 AM IST
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh and save
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          set -euo pipefail
+          if [ -z "$IG_ACCESS_TOKEN" ]; then echo "::error::IG_ACCESS_TOKEN secret is missing (see SETUP.md)"; exit 1; fi
+          resp=$(curl -sS -G https://graph.instagram.com/refresh_access_token \
+                   --data-urlencode grant_type=ig_refresh_token --data-urlencode "access_token=$IG_ACCESS_TOKEN")
+          new=$(echo "$resp" | python3 -c 'import sys,json; print(json.load(sys.stdin).get("access_token",""))')
+          if [ -z "$new" ]; then echo "::error::Refresh failed: $(echo "$resp" | sed "s/$IG_ACCESS_TOKEN/***/g")"; exit 1; fi
+          echo "::add-mask::$new"
+          if [ -z "${GH_TOKEN:-}" ]; then
+            echo "::warning::Token renewed but GH_PAT is not set, so the new token was not saved. Add GH_PAT (SETUP.md step 3) or paste a new token every ~50 days."
+            exit 0
+          fi
+          echo -n "$new" | gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY"
+          echo "Saved renewed token (valid ~60 days)."
