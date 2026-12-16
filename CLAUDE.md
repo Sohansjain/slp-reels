@@ -17,9 +17,9 @@ This repository makes and posts one animated photography-tip Reel a day to Insta
      check with `ffmpeg -i FILE -af ebur128 -vn -f null -` that integrated loudness is about -14 LUFS.
 3. Render to `reels/NN_<slug>.mp4`. Check 4–5 frames by eye (ffmpeg -ss … -frames:v 1) for cut-off or
    overlapping text before posting.
-4. Commit and push to `main`. Video URL:
-   `https://raw.githubusercontent.com/Sohansjain/slp-reels/main/reels/NN_<slug>.mp4`
-   Confirm it returns HTTP 200 with curl before posting. If it does not (for example the repository is
+4. Commit and push to `main`. Use a URL pinned to the commit (the `main` URL can serve a stale cached file):
+   `https://raw.githubusercontent.com/Sohansjain/slp-reels/<full commit sha>/reels/NN_<slug>.mp4`
+   Confirm with `curl -sI` that it returns HTTP 200 and its content-length equals the local file size. If it does not (for example the repository is
    private), stop and report it; don't post.
 5. Post with Windsor `instagram_create_video_post` (account above), `share_to_feed: true`.
    Caption: a one-line hook, 2–4 short lines with the key takeaway, a "Save this" / "Follow" call to
@@ -32,6 +32,9 @@ This repository makes and posts one animated photography-tip Reel a day to Insta
 ## Weekly (Sundays)
 Pull 7-day reach, views, saves, shares and follows for the Reels in `POSTED.md` and append a short
 summary to `REPORT.md`: which topics did best, and adjust the order of upcoming topics toward them.
+
+## Notes
+- Windsor.ai cannot delete Instagram posts (no permission). If a post must go, the owner deletes it in the app.
 
 ## Never
 - Repost other people's photos or videos.
