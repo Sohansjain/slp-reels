@@ -51,7 +51,7 @@ def frame(t):
             b = a * ease((t - 10.8 - i*0.35) / 0.4)
             ctext(d, 760 + i*230, k, fB(80), ACC, b); ctext(d, 860 + i*230, v, fM(48), FG, b)
     else:
-        outro(d, t, 13.2)
+        outro(im, d, t, 13.2)
     return im
 
 if __name__ == "__main__":

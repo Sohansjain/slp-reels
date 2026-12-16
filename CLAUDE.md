@@ -8,7 +8,9 @@ This repository makes and posts one animated photography-tip Reel a day to Insta
 2. Write `tips/tNN_<slug>.py` in the same style as `tips/t01_aperture.py`, using `slp/lib.py`:
    - 1080x1920, 12–20 seconds. Hook question in the first 2.5 s, then animated explanation, a short
      cheat sheet, then `outro()`.
-   - Keep the look: dark background, amber accent, Inter font, "PHOTO TIP #NN" header.
+   - Keep the look: dark background, amber accent, Inter font. `canvas()` draws the official logo
+     (`logo.png`) and the "PHOTO TIP #NN" header; `outro(im, d, t, start)` shows the large logo. Keep
+     content below y≈260 so it never overlaps the header.
    - Pass `chord=NN` to `render()` so the background tone varies.
 3. Render to `reels/NN_<slug>.mp4`. Check 4–5 frames by eye (ffmpeg -ss … -frames:v 1) for cut-off or
    overlapping text before posting.

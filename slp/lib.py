@@ -1,5 +1,7 @@
 """Shared helpers for Shutter Lens Photography animated Reels (1080x1920, 30fps)."""
 import math, subprocess
+import os
+from functools import lru_cache
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
@@ -22,17 +24,33 @@ def mix(c, a):
 def ctext(d, y, txt, f, fill, alpha=1.0):
     w = d.textlength(txt, font=f); d.text(((W - w) / 2, y), txt, font=f, fill=mix(fill, alpha))
 
+LOGO_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "logo.png")
+
+@lru_cache(maxsize=16)
+def logo(size):
+    return Image.open(LOGO_PATH).convert("RGBA").resize((size, size), Image.LANCZOS)
+
+def paste_logo(im, size, x, y, alpha=1.0):
+    lg = logo(size)
+    if alpha < 1:
+        lg = lg.copy(); lg.putalpha(lg.getchannel("A").point(lambda v: int(v * alpha)))
+    im.paste(lg, (int(x), int(y)), lg)
+
 def canvas(tip_no):
-    im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
-    d.text((70, 90), "SHUTTER LENS", font=fB(34), fill=ACC)
-    d.text((70, 134), f"PHOTO TIP #{tip_no:02d}", font=fM(28), fill=MUTED)
+    im = Image.new("RGB", (W, H), BG)
+    paste_logo(im, 120, 60, 70)
+    d = ImageDraw.Draw(im)
+    d.text((200, 94), "SHUTTER LENS PHOTOGRAPHY", font=fB(32), fill=FG)
+    d.text((200, 138), f"PHOTO TIP #{tip_no:02d}", font=fM(28), fill=ACC)
     return im, d
 
-def outro(d, t, start):
+def outro(im, d, t, start):
     a = ease((t - start) / 0.5)
-    ctext(d, 760, "Save this for your", fB(80), FG, a); ctext(d, 860, "next shoot", fB(80), ACC, a)
-    ctext(d, 1060, "Follow @shutterlensphotography", fM(50), FG, a)
-    ctext(d, 1130, "for a new photo tip every day", fM(42), MUTED, a)
+    size = int(300 + 80 * ease((t - start) / 0.8))
+    paste_logo(im, size, (W - size) / 2, 560 - size / 2, a)
+    ctext(d, 820, "Save this for your", fB(80), FG, a); ctext(d, 920, "next shoot", fB(80), ACC, a)
+    ctext(d, 1110, "Follow @shutterlensphotography", fM(50), FG, a)
+    ctext(d, 1180, "for a new photo tip every day", fM(42), MUTED, a)
 
 # A few soft chords so consecutive Reels don't all sound the same.
 CHORDS = [(220, 277.18, 329.63, 440), (196, 246.94, 293.66, 392), (174.61, 220, 261.63, 349.23), (233.08, 293.66, 349.23, 466.16)]
